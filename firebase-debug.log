@@ -1,0 +1,210 @@
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-17T13:19:35.009Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.009Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.009Z] > refreshing access token with scopes: []
+[debug] [2025-09-17T13:19:35.012Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-17T13:19:35.012Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.034Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.035Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.035Z] > refreshing access token with scopes: []
+[debug] [2025-09-17T13:19:35.035Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-17T13:19:35.035Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.039Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.039Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.040Z] > refreshing access token with scopes: []
+[debug] [2025-09-17T13:19:35.040Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-17T13:19:35.040Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.043Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.043Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.043Z] > refreshing access token with scopes: []
+[debug] [2025-09-17T13:19:35.043Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-17T13:19:35.043Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.045Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.045Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.045Z] > refreshing access token with scopes: []
+[debug] [2025-09-17T13:19:35.045Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-17T13:19:35.045Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.047Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.047Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.047Z] > refreshing access token with scopes: []
+[debug] [2025-09-17T13:19:35.047Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-17T13:19:35.047Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.048Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.048Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.049Z] > refreshing access token with scopes: []
+[debug] [2025-09-17T13:19:35.049Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-17T13:19:35.049Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.050Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.050Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.051Z] > refreshing access token with scopes: []
+[debug] [2025-09-17T13:19:35.051Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-17T13:19:35.051Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.052Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.052Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.052Z] > refreshing access token with scopes: []
+[debug] [2025-09-17T13:19:35.053Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-17T13:19:35.053Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-17T13:19:35.150Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.150Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.150Z] > refreshing access token with scopes: []
+[debug] [2025-09-17T13:19:35.151Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-17T13:19:35.151Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.158Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.158Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.158Z] > refreshing access token with scopes: []
+[debug] [2025-09-17T13:19:35.159Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-17T13:19:35.159Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.164Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.164Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.164Z] > refreshing access token with scopes: []
+[debug] [2025-09-17T13:19:35.165Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-17T13:19:35.165Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.167Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.167Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.167Z] > refreshing access token with scopes: []
+[debug] [2025-09-17T13:19:35.167Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-17T13:19:35.167Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.169Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.169Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.169Z] > refreshing access token with scopes: []
+[debug] [2025-09-17T13:19:35.170Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-17T13:19:35.170Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.172Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.172Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.172Z] > refreshing access token with scopes: []
+[debug] [2025-09-17T13:19:35.172Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-17T13:19:35.172Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.173Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.173Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.173Z] > refreshing access token with scopes: []
+[debug] [2025-09-17T13:19:35.174Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-17T13:19:35.174Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.178Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.178Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.178Z] > refreshing access token with scopes: []
+[debug] [2025-09-17T13:19:35.178Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-17T13:19:35.178Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.179Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.179Z] Checked if tokens are valid: false, expires at: 1758041993884
+[debug] [2025-09-17T13:19:35.179Z] > refreshing access token with scopes: []
+[debug] [2025-09-17T13:19:35.180Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-17T13:19:35.180Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.249Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-17T13:19:35.249Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.269Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/fcm.googleapis.com [none]
+[debug] [2025-09-17T13:19:35.269Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/fcm.googleapis.com x-goog-quota-user=projects/ultah1
+[debug] [2025-09-17T13:19:35.271Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-17T13:19:35.271Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.283Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/identitytoolkit.googleapis.com [none]
+[debug] [2025-09-17T13:19:35.283Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/identitytoolkit.googleapis.com x-goog-quota-user=projects/ultah1
+[debug] [2025-09-17T13:19:35.285Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-17T13:19:35.286Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.298Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebasecrashlytics.googleapis.com [none]
+[debug] [2025-09-17T13:19:35.298Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebasecrashlytics.googleapis.com x-goog-quota-user=projects/ultah1
+[debug] [2025-09-17T13:19:35.317Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-17T13:19:35.317Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.333Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebaseio.com [none]
+[debug] [2025-09-17T13:19:35.334Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebaseio.com x-goog-quota-user=projects/ultah1
+[debug] [2025-09-17T13:19:35.347Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-17T13:19:35.348Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.363Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/storage.googleapis.com [none]
+[debug] [2025-09-17T13:19:35.363Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/storage.googleapis.com x-goog-quota-user=projects/ultah1
+[debug] [2025-09-17T13:19:35.365Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-17T13:19:35.365Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.377Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/storage.googleapis.com [none]
+[debug] [2025-09-17T13:19:35.377Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/storage.googleapis.com x-goog-quota-user=projects/ultah1
+[debug] [2025-09-17T13:19:35.379Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-17T13:19:35.379Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.390Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebaseremoteconfig.googleapis.com [none]
+[debug] [2025-09-17T13:19:35.390Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebaseremoteconfig.googleapis.com x-goog-quota-user=projects/ultah1
+[debug] [2025-09-17T13:19:35.406Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-17T13:19:35.408Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.423Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/fcm.googleapis.com [none]
+[debug] [2025-09-17T13:19:35.423Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/fcm.googleapis.com x-goog-quota-user=projects/ultah1
+[debug] [2025-09-17T13:19:35.427Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-17T13:19:35.428Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.437Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebaseio.com [none]
+[debug] [2025-09-17T13:19:35.437Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebaseio.com x-goog-quota-user=projects/ultah1
+[debug] [2025-09-17T13:19:35.439Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-17T13:19:35.439Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.451Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebaseremoteconfig.googleapis.com [none]
+[debug] [2025-09-17T13:19:35.451Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebaseremoteconfig.googleapis.com x-goog-quota-user=projects/ultah1
+[debug] [2025-09-17T13:19:35.464Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-17T13:19:35.464Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.477Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/ [none]
+[debug] [2025-09-17T13:19:35.477Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/ x-goog-quota-user=projects/ultah1
+[debug] [2025-09-17T13:19:35.484Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-17T13:19:35.484Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.497Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-09-17T13:19:35.497Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/ultah1
+[debug] [2025-09-17T13:19:35.516Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-17T13:19:35.516Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.531Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-09-17T13:19:35.532Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/ultah1
+[debug] [2025-09-17T13:19:35.534Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-17T13:19:35.535Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.547Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-09-17T13:19:35.547Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/ultah1
+[debug] [2025-09-17T13:19:35.561Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-17T13:19:35.561Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.576Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/ [none]
+[debug] [2025-09-17T13:19:35.576Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/ x-goog-quota-user=projects/ultah1
+[debug] [2025-09-17T13:19:35.577Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-17T13:19:35.577Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.590Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/identitytoolkit.googleapis.com [none]
+[debug] [2025-09-17T13:19:35.590Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/identitytoolkit.googleapis.com x-goog-quota-user=projects/ultah1
+[debug] [2025-09-17T13:19:35.609Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-17T13:19:35.609Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.630Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-09-17T13:19:35.630Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/ultah1
+[debug] [2025-09-17T13:19:35.639Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-17T13:19:35.639Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T13:19:35.655Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebasecrashlytics.googleapis.com [none]
+[debug] [2025-09-17T13:19:35.656Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebasecrashlytics.googleapis.com x-goog-quota-user=projects/ultah1
+[debug] [2025-09-17T13:19:36.373Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebasecrashlytics.googleapis.com 200
+[debug] [2025-09-17T13:19:36.373Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebasecrashlytics.googleapis.com [omitted]
+[debug] [2025-09-17T13:19:36.385Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/fcm.googleapis.com 200
+[debug] [2025-09-17T13:19:36.385Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/fcm.googleapis.com [omitted]
+[debug] [2025-09-17T13:19:36.407Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/identitytoolkit.googleapis.com 200
+[debug] [2025-09-17T13:19:36.408Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/identitytoolkit.googleapis.com [omitted]
+[debug] [2025-09-17T13:19:36.431Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebaseio.com 403
+[debug] [2025-09-17T13:19:36.432Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebaseio.com [omitted]
+[debug] [2025-09-17T13:19:36.491Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/storage.googleapis.com 200
+[debug] [2025-09-17T13:19:36.492Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/storage.googleapis.com [omitted]
+[debug] [2025-09-17T13:19:36.526Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebaseremoteconfig.googleapis.com 200
+[debug] [2025-09-17T13:19:36.532Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebaseremoteconfig.googleapis.com [omitted]
+[debug] [2025-09-17T13:19:36.544Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/storage.googleapis.com 200
+[debug] [2025-09-17T13:19:36.544Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/storage.googleapis.com [omitted]
+[debug] [2025-09-17T13:19:36.561Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebaseio.com 403
+[debug] [2025-09-17T13:19:36.561Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebaseio.com [omitted]
+[debug] [2025-09-17T13:19:36.580Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/fcm.googleapis.com 200
+[debug] [2025-09-17T13:19:36.580Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/fcm.googleapis.com [omitted]
+[debug] [2025-09-17T13:19:36.590Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebaseremoteconfig.googleapis.com 200
+[debug] [2025-09-17T13:19:36.595Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebaseremoteconfig.googleapis.com [omitted]
+[debug] [2025-09-17T13:19:36.624Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-09-17T13:19:36.624Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-09-17T13:19:36.625Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-09-17T13:19:36.625Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-09-17T13:19:36.642Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-09-17T13:19:36.642Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-09-17T13:19:36.684Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebasecrashlytics.googleapis.com 200
+[debug] [2025-09-17T13:19:36.684Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebasecrashlytics.googleapis.com [omitted]
+[debug] [2025-09-17T13:19:36.697Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/identitytoolkit.googleapis.com 200
+[debug] [2025-09-17T13:19:36.697Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/identitytoolkit.googleapis.com [omitted]
+[debug] [2025-09-17T13:19:36.716Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-09-17T13:19:36.717Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-09-17T13:19:36.939Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/ 200
+[debug] [2025-09-17T13:19:36.939Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/ [omitted]
+[debug] [2025-09-17T13:19:36.987Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/ 200
+[debug] [2025-09-17T13:19:36.987Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/ultah1/services/ [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-17T13:19:36.993Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-09-17T13:19:36.993Z] > authorizing via signed-in user (tsaqib544@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-17T13:19:37.022Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-09-17T13:19:37.023Z] > authorizing via signed-in user (tsaqib544@gmail.com)
